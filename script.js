@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* Typewriter rotating words */
-  const words = ["Superstar","Sunshine","Legend","Rockstar"];
+  const words = ["Superstar","Sunshine","Legend","sweartheart"];
   let twIndex=0, charIndex=0, typing=true;
   const twEl=document.getElementById('tw-word');
   function startTypewriter(){
@@ -102,3 +102,4 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   draw();
 });
+
